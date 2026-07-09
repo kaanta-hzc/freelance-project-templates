@@ -1,39 +1,18 @@
-# Freelance Project Templates
+# 已并入 jason-workflows
 
-Reusable project skeletons for AI-assisted freelance delivery work.
+这个仓库的内容已经并入总仓库：
 
-This repository collects public-safe templates extracted from real workflow practice, but stripped down to reusable structure only.
+- [`kaanta-hzc/jason-workflows`](https://github.com/kaanta-hzc/jason-workflows)
 
-## Included Templates
+对应的新路径是：
 
-- `templates/engineering-drawing-template`
-- `templates/simulation-template`
-- `templates/data-analysis-template`
-- `templates/paper-revision-template`
+- [`workflows/freelance-project-templates`](https://github.com/kaanta-hzc/jason-workflows/tree/main/workflows/freelance-project-templates)
 
-## What These Templates Keep
+建议直接从总仓库进入：
 
-- stable project folder structure
-- reference materials area
-- iteration rounds
-- final draft and delivery areas
-- progress, summary, and agent-facing docs
+- [`Jason的工作流`](https://github.com/kaanta-hzc/jason-workflows)
 
-## What They Do Not Include
+说明：
 
-- client raw files
-- completed delivery packages
-- private screenshots or communication logs
-- machine-specific runtime state
-
-## Suggested Use
-
-1. Pick the closest template.
-2. Copy the full template folder into a new project directory.
-3. Rename the folder to your project name.
-4. Fill `需求.md`, `项目摘要.md`, and `进度.md`.
-5. Put original materials into `01_参考资料/`.
-
-## More
-
-- See [INSTALL.md](./INSTALL.md) for setup advice.
+- 这个旧仓库保留，主要是为了兼容历史链接
+- 后续更新将以 `jason-workflows` 为主，本仓库不再作为主入口维护
